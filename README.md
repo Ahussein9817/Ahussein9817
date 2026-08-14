@@ -8,7 +8,7 @@
 
 <br/>
 
-*Mathematician. Data Scientist. Lover of hard problems and good data.*
+*Mathematician. Data Scientist*
 
 I'm drawn to the intersection of **quantitative modeling** and **NLP** —  
 especially building language technologies that work for underserved, low-resource language communities.
