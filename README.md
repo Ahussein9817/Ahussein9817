@@ -23,6 +23,7 @@ Multilingual NLP & low-resource language technologies
 Time-series forecasting & financial modeling  
 Retrieval-Augmented Generation (RAG) & applied LLMs  
 Machine learning for classification & anomaly detection  
+Structured + unstructured data fusion for predictive risk modeling  
 
 ---
 
@@ -53,6 +54,7 @@ Machine learning for classification & anomaly detection
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
 ---
 
@@ -60,6 +62,7 @@ Machine learning for classification & anomaly detection
 
 | Project | Description |
 |--------|-------------|
+| [Early-Warning Risk Triage](https://github.com/Ahussein9817/early-warning-risk-triage) | Tests whether fusing complaint narrative text with structured fields improves prediction of case escalation on real CFPB data — [Live Demo](https://early-warning-risk-triage.streamlit.app) |
 | [Financial Document RAG](https://github.com/Ahussein9817/financial-document-rag) | Q&A system over financial documents using LangChain, ChromaDB & OpenAI |
 | [Energy Market Forecasting](https://github.com/Ahussein9817/energy-market-forecasting) | Electricity price forecasting with ensemble models & exogenous shock analysis |
 | [Movie Recommender](https://github.com/Ahussein9817/movie-recommender) | Content-based movie recommendation app — [Live Demo](https://movie-recommender-afgzzdfwxhk4bg67ylmefd.streamlit.app) |
