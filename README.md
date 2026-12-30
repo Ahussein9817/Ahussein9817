@@ -2,9 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=60&duration=3000&pause=2000&color=4A90D9&center=true&vCenter=true&width=600&height=120&lines=Hi%2C+I'm+Amina" alt="Hi, I'm Amina" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&pause=1500&color=4A90D9&center=true&vCenter=true&width=600&height=50&lines=AI+Engineer;Data+Scientist;ML+Engineer;Data+Engineer" alt="AI Engineer, Data Scientist, ML Engineer, Data Engineer" />
-
-*Mathematician. Data Scientist.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&pause=1500&color=4A90D9&center=true&vCenter=true&width=600&height=50&lines=AI+Engineer;Data+Scientist;ML+Engineer;Data+Engineer;NLP+Enthusiast" alt="AI Engineer, Data Scientist, ML Engineer, Data Engineer, NLP Enthusiast" />
 
 </div>
 
