@@ -29,8 +29,53 @@ A walkthrough of a sparse attention paper, with slides and a recorded talk.
 
 ## Tools
 
-**Languages:** Python, SQL, R, TypeScript, JavaScript, HTML/CSS  
-**Machine learning and statistics:** scikit-learn, XGBoost, statsmodels (SARIMAX), SciPy, imbalanced-learn, SHAP, pandas, NumPy  
-**LLMs and retrieval:** RAG, LangChain, LangGraph, Claude API, OpenAI API, sentence-transformers, BM25, ChromaDB, MCP, LLM evaluation  
-**Data and services:** PostgreSQL, Supabase, SQLite, MongoDB, FastAPI, Pydantic, ETL pipelines, data validation  
-**Engineering and delivery:** Docker, GitHub Actions, pytest, MLflow, Deno, Streamlit, Vercel, GitHub Pages, Tableau
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat&logo=html5&logoColor=white)
+
+**Machine learning and statistics**  
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat)
+![statsmodels (SARIMAX)](https://img.shields.io/badge/statsmodels%20%28SARIMAX%29-3F5E8C?style=flat)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=black)
+![imbalanced-learn](https://img.shields.io/badge/imbalanced--learn-5A6B7B?style=flat)
+![SHAP](https://img.shields.io/badge/SHAP-8E44AD?style=flat)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+**LLMs and retrieval**  
+![RAG](https://img.shields.io/badge/RAG-0E6E85?style=flat)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=claude&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat)
+![sentence-transformers](https://img.shields.io/badge/sentence--transformers-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![BM25](https://img.shields.io/badge/BM25-555555?style=flat)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
+![LLM evaluation](https://img.shields.io/badge/LLM%20evaluation-2E7D32?style=flat)
+
+**Data and services**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![ETL pipelines](https://img.shields.io/badge/ETL%20pipelines-6D4C41?style=flat)
+![data validation](https://img.shields.io/badge/data%20validation-607D8B?style=flat)
+
+**Engineering and delivery**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![Deno](https://img.shields.io/badge/Deno-000000?style=flat&logo=deno&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=githubpages&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat)
