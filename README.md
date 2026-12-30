@@ -10,7 +10,7 @@ M.S. Data Science student at Vanderbilt (expected May 2027), with a B.A. in Math
 Matches synthetic patient notes to 375,580 clinical trials and checks eligibility rule by rule, with quotes from the trial text. Ranking quality (nDCG@10) rose from 0.325 with keyword search to 0.543 on 50 held-out cases. Research prototype, not for clinical use.
 
 ### [Electricity price forecasting](https://github.com/Ahussein9817/energy-market-forecasting)
-Data pipeline, backtest and locally run forecasting service on New York grid data. A day-ahead weather forecast cut error 18% against "same hour yesterday" when the model was trained on observed temperatures; trained on forecasts, the gain was 8% and not significant.
+Data pipeline, backtest and locally run forecasting service on New York grid data. Using only information available before the day-ahead market closes, a weather-based XGBoost model had 16% lower error than repeating yesterday's price in a 709-day backtest.
 
 ### [Fraud detection and risk monitoring](https://github.com/Ahussein9817/CreditCardFraudDetection)
 Threshold selection, error analysis and monitoring on 1.85M simulated card transactions. On the held-out test set: 0.909 recall, 0.424 precision.
@@ -23,6 +23,8 @@ A walkthrough of a sparse attention paper, with slides and a recorded talk.
 
 ## Tools
 
-**Languages:** Python, SQL, R  
-**ML and LLMs:** scikit-learn, XGBoost, SHAP, sentence-transformers, RAG, LangGraph, LLM evaluation  
-**Data and services:** PostgreSQL, MongoDB, FastAPI, Docker, GitHub Actions, Streamlit, Tableau
+**Languages:** Python, SQL, R, TypeScript, JavaScript, HTML/CSS  
+**Machine learning and statistics:** scikit-learn, XGBoost, statsmodels (SARIMAX), SciPy, imbalanced-learn, SHAP, pandas, NumPy  
+**LLMs and retrieval:** RAG, LangChain, LangGraph, Claude API, OpenAI API, sentence-transformers, BM25, ChromaDB, MCP, LLM evaluation  
+**Data and services:** PostgreSQL, Supabase, SQLite, MongoDB, FastAPI, Pydantic, ETL pipelines, data validation  
+**Engineering and delivery:** Docker, GitHub Actions, pytest, MLflow, Deno, Streamlit, Vercel, GitHub Pages, Tableau
